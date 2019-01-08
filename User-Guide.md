@@ -5,10 +5,10 @@ This wiki contains documentation of POMBuilder. You can add this extension to Ch
 ## View, Copy and Paste Your Locator on the POM Builder Tab
 1. Right click on the element of interest
 2. Select `Inspect`
-3. Chrome DevTools opens up
-4. Under the Elements tab, select the POM Builder tab (usually the last tab)
-5. You can click directly on the DOM tree or use the `Identify` pointer of Chrome DevTools to select your desired element
-6. The recommended locators for the selected element will generated on the POM Builder tab
+3. **Chrome DevTools** opens up
+4. Under the `Elements` tab, select the `POM Builder` tab (usually the last tab)
+5. You can click directly on the DOM tree or use the `Identify` pointer of **Chrome DevTools** to select your desired element
+6. The recommended locators for the selected element will generated on the `POM Builder` tab
 7. Click the `Copy` button right after a locator to copy its value
 8. Click the `Find` button right after a locator to test it using Locator Test
 9. If you see that Locator Test returns 1/1 (the locator uniquely identifies the element), you're safe to use that locator. Copy it to the corresponding page object of your test project (Protractor, Selenium and TestArchitect).
@@ -32,11 +32,11 @@ Currently, POM Builder supports 4 types of output:
 * TestArchitect: the interface elements used in [TestArchitect](https://www.testarchitect.com)
 
 If you are using another test framework which has a different syntax, you could add a new output template following the below steps:
-1. Open POM Builder tab in Chrome DevTools
+1. Open `POM Builder` tab in **Chrome DevTools**
 2. Click the <Gear> button
 3. In `Template Configuration`, click `Add New`
 4. Define the name for your new output template (i.e. Selenium Ruby)
-5. Type your desired output in the `Current Template` textbox. **Note**: %type and %value are the macros for the locator type and its value respectively. Remember to put them in your template for a valid locator output.
+5. Type your desired output in the `Current Template` textbox. **Note**: `%type` and `%value` are the macros for the locator type and its value respectively. Remember to put them in your template for a valid locator output.
 6. View `Example Result` value to check whether your defined output is valid
 7. Click `Apply` to save the new template
 
