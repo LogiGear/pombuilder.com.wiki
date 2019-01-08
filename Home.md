@@ -2,7 +2,7 @@ Welcome to the POMBuilder wiki!
 
 This wiki contains documentation of POMBuilder. You can add this extension to Chrome [here](https://chrome.google.com/webstore/detail/pombuilder-%E2%80%93-auto-generat/akcejfbfkkjnghlfngighgncolfaghco).
 
-## View, copy and paste your locator on the POM Builder tab
+## View, Copy and Paste Your Locator on the POM Builder Tab
 1. Right click on the element of interest
 2. Select `Inspect`
 3. Chrome DevTools opens up
@@ -24,10 +24,7 @@ This wiki contains documentation of POMBuilder. You can add this extension to Ch
 3. After select your desired selector, the selected locator will be saved in the clipboard
 4. Feel free to paste it anywhere you want
 
-
-
-
-## Define Out Templates
+## Define New Output Templates
 Currently, POM Builder supports 4 types of output:
 * Raw Value: the raw value of the element locator
 * Protractor: the locator template written in Typescript for Protractor projects
