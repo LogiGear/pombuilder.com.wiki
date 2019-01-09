@@ -48,15 +48,15 @@ Let's say you're using Mocha to write your Selenium tests in Javascript, and you
 To save time, you could take advantage of POM Builder Template Configuration feature to define your customized output template. 
 1. Create a new output template named Mocha with the following information. Note that `%type` is the macro for the locator type and `%value` is the macro for the output value.
 
-<a href="https://imgur.com/A6BSvVg"><img src="https://i.imgur.com/A6BSvVg.png" title="source: imgur.com" width="400"/></a>
+<a href="https://imgur.com/A6BSvVg"><img src="https://i.imgur.com/A6BSvVg.png" title="source: imgur.com" width="600"/></a>
 
 2. Mocha will appear in the Output dropdown list.
 
-<a href="https://imgur.com/6M7mCX9"><img src="https://i.imgur.com/6M7mCX9.png" title="source: imgur.com" width="400"/></a>
+<a href="https://imgur.com/6M7mCX9"><img src="https://i.imgur.com/6M7mCX9.png" title="source: imgur.com" width="600"/></a>
 
 3. Select it then copy a locator. The locator will be copied to clipboard in your pre-defined template.
 
-<a href="https://imgur.com/paLHExF"><img src="https://i.imgur.com/paLHExF.png" title="source: imgur.com" width="400"/></a>
+<a href="https://imgur.com/paLHExF"><img src="https://i.imgur.com/paLHExF.png" title="source: imgur.com" width="600"/></a>
 
 4. When you paste it to any editor, you'll see something like the below.
 
