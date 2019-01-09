@@ -40,3 +40,25 @@ If you are using another test framework which has a different syntax, you could 
 6. View `Example Result` value to check whether your defined output is valid
 7. Click `Apply` to save the new template
 
+**EXAMPLE**
+Let's say you're using Mocha to write your Selenium tests in Javascript, and you have to define your element locators frequently as below:
+
+<a href="https://imgur.com/X3ISvef"><img src="https://i.imgur.com/X3ISvef.png" title="source: imgur.com" /></a>
+
+To save time, you could take advantage of POM Builder Template Configuration feature to define your customized output template. 
+1. Create a new output template named Mocha with the following information. Note that `%type` is the macro for the locator type and `%value` is the macro for the output value.
+
+<a href="https://imgur.com/A6BSvVg"><img src="https://i.imgur.com/A6BSvVg.png" title="source: imgur.com" /></a>
+
+2. Mocha will appear in the Output dropdown list.
+
+<a href="https://imgur.com/6M7mCX9"><img src="https://i.imgur.com/6M7mCX9.png" title="source: imgur.com" /></a>
+
+3. Select it then copy a locator. The locator will be copied to clipboard in your pre-defined template.
+
+<a href="https://imgur.com/paLHExF"><img src="https://i.imgur.com/paLHExF.png" title="source: imgur.com" /></a>
+
+4. When you paste it to any editor, you'll see something like the below.
+
+`driver.findElement(webdriver.By.id(identifierId))`
+
