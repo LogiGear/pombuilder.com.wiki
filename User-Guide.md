@@ -31,34 +31,35 @@ Currently, POM Builder supports 4 types of output:
 * Selenium Java: the locator in the typical Java syntax used to locate elements in Selenium
 * TestArchitect: the interface elements used in [TestArchitect](https://www.testarchitect.com)
 
-If you are using another test framework which has a different syntax, you could add a new output template following the below steps:
-1. Open `POM Builder` tab in **Chrome DevTools**
-2. Click the <Gear> button
-3. In `Template Configuration`, click `Add New`
-4. Define the name for your new output template (i.e. Selenium Ruby)
-5. Type your desired output in the `Current Template` textbox. **Note**: `%type` and `%value` are the macros for the locator type and its value respectively. Remember to put them in your template for a valid locator output.
-6. View `Example Result` value to check whether your defined output is valid
-7. Click `Apply` to save the new template
+If you are using another test framework which has a different syntax, you could add a new output template, e.g. `driver.findElement(by.%type(%value))` in which `%type` and `%value` are the macros for the locator type ('Id') and its value ('someID') respectively. Remember to put them in your template for a valid locator output.
 
 **EXAMPLE**
-Let's say you're using Mocha to write your Selenium tests in Javascript, and you have to define your element locators frequently as below:
+Let's say you're using [selenium-webdriver](https://www.npmjs.com/package/selenium-webdriver) to write your Selenium tests in Javascript, and you have to define your element locators frequently as below:
 
 <a href="https://imgur.com/X3ISvef"><img src="https://i.imgur.com/X3ISvef.png" title="source: imgur.com" /></a>
 
-To save time, you could take advantage of POM Builder Template Configuration feature to define your customized output template. 
-1. Create a new output template named Mocha with the following information. Note that `%type` is the macro for the locator type and `%value` is the macro for the output value.
+To save time, you could take advantage of **POM Builder Template Configuration** feature to define your customized output template. 
+1. Open `POM Builder` tab in **Chrome DevTools**
+
+2. Click the <Gear> button
+
+3. In `Template Configuration`, click `Add New`
+
+4. Create a new output template named `Selenium JS` with the following information. Note that `%type` is the macro for the locator type and `%value` is the macro for the output value.
 
 <a href="https://imgur.com/A6BSvVg"><img src="https://i.imgur.com/A6BSvVg.png" title="source: imgur.com" width="600"/></a>
 
-2. Mocha will appear in the Output dropdown list.
+5. Review the `Example Result` value to check whether your defined output is valid then click `Apply` to save the new template
+
+6. `Selenium JS` will appear in the Output dropdown list.
 
 <a href="https://imgur.com/6M7mCX9"><img src="https://i.imgur.com/6M7mCX9.png" title="source: imgur.com" width="600"/></a>
 
-3. Select it then copy a locator. The locator will be copied to clipboard in your pre-defined template.
+7. Select it then copy a locator. The locator will be copied to clipboard in your pre-defined template.
 
 <a href="https://imgur.com/paLHExF"><img src="https://i.imgur.com/paLHExF.png" title="source: imgur.com" width="600"/></a>
 
-4. When you paste it to any editor, you'll see something like the below.
+8. When you paste it to any editor, you'll see something like the below.
 
 `driver.findElement(webdriver.By.id(identifierId))`
 
