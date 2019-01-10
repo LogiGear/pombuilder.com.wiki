@@ -31,7 +31,7 @@ Currently, POM Builder supports 4 types of output:
 * Selenium Java: the locator in the typical Java syntax used to locate elements in Selenium
 * TestArchitect: the interface elements used in [TestArchitect](https://www.testarchitect.com)
 
-If you are using another test framework which has a different syntax, you could add a new output template, e.g. `driver.findElement(by.%type(%value))` in which `%type` and `%value` are the macros for the locator type ('Id') and its value ('someID') respectively. Remember to put them in your template for a valid locator output.
+If you are using another test framework which has a different syntax, you could add a new output template, e.g. `driver.findElement(webdriver.By.%type(%value))` in which `%type` and `%value` are the macros for the locator type ('Id') and its value ('someID') respectively. Remember to put them in your template for a valid locator output.
 
 **EXAMPLE**
 Let's say you're using [selenium-webdriver](https://www.npmjs.com/package/selenium-webdriver) to write your Selenium tests in Javascript, and you have to define your element locators frequently as below:
