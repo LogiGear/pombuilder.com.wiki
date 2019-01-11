@@ -8,10 +8,10 @@ This wiki contains documentation of POMBuilder. You can add this extension to Ch
 3. **Chrome DevTools** opens up
 4. Under the `Elements` tab, select the `POM Builder` tab (usually the last tab)
 5. You can click directly on the DOM tree or use the `Identify` pointer of **Chrome DevTools** to select your desired element
-6. The recommended locators for the selected element will generated on the `POM Builder` tab
+6. **Smart Gen** recommends the best locators for the selected element on the `POM Builder` tab
 7. Click the `Copy` button right after a locator to copy its value
 8. Click the `Find` button right after a locator to test it using Locator Test
-9. If you see that Locator Test returns 1/1 (the locator uniquely identifies the element), you're safe to use that locator. Copy it to the corresponding page object of your test project (Protractor, Selenium and TestArchitect).
+9. If you see that **Locator Test** returns 1/1 (the locator uniquely identifies the element), you're safe to use that locator. Copy it to the corresponding page object of your test project (Protractor, Selenium and TestArchitect).
 10. If Locator Test returns 0/0 or 1/X (the locator doesn't retrieve any element or the locator points to multiple elements), you must refine the locator until it returns 1/1
 
 ## Quick Copy
