@@ -1,4 +1,9 @@
 # WHAT'S NEW IN EACH VERSION
+## Version: 1.0.124
+- You can now generate locators for Gondola Framework (https://www.gondolatest.com)
+- More information on the popup window
+- Minor bug fixes
+
 ## Version: 1.0.104
 **Improvements:**
 - POM Builder can now generate the frame path for an element located inside an iFrame. This frame path could be only used by [TestArchitect](https://www.testarchitect.com). Frame paths help you quickly switch to the desired element by only one “switch frame” action. This approach is more convenient than using multiple `driver.switchTo().frame()` statements like what we usually have to do in Selenium. As a result, we got fewer script lines that achieve the same outcome.
