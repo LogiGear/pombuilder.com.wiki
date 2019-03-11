@@ -1,6 +1,5 @@
 # WHAT'S NEW IN EACH VERSION
 ## Version: 1.0.124
-- You can now generate locators for Gondola Framework (https://www.gondolatest.com)
 - More information on the popup window
 - Minor bug fixes
 
