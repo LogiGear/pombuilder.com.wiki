@@ -1,6 +1,6 @@
 Welcome to the POMBuilder wiki! 
 
-This wiki contains documentation for POMBuilder for Microsoft Edge. 
+This wiki contains documentation for POMBuilder for Microsoft Edge. You can add this extension to Microsoft Edge [here](https://microsoftedge.microsoft.com/addons/detail/pom-builder-%E2%80%93-autogenera/kdgiddfmbapffpebgjkajbodhcicmkml).
 
 ## View, Copy and Paste Your Locator in the POM Builder Tab
 1. Right click on the element you want to locate.
