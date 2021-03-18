@@ -1,4 +1,8 @@
 # WHAT'S NEW IN EACH VERSION
+## Version: 1.1.3
+- Supports Shadow DOM
+- Minor bug fixes
+
 ## Version: 1.0.124
 - More information on the popup window
 - Minor bug fixes
