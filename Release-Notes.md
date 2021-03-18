@@ -1,4 +1,8 @@
 # WHAT'S NEW IN EACH VERSION
+
+## Version: 1.1
+- New output template for WebdriverIO projects
+- Alpha support for capturing Shadow DOM element locators
 ## Version: 1.0.124
 - More information on the popup window
 - Minor bug fixes
