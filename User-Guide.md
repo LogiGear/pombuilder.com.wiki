@@ -47,7 +47,7 @@ Let's say you're using [selenium-webdriver](https://www.npmjs.com/package/seleni
 <a href="https://imgur.com/X3ISvef"><img src="https://i.imgur.com/X3ISvef.png" title="source: imgur.com" /></a>
 
 To save time, you can take advantage of the **POM Builder Template Configuration** feature to define your custom output template. 
-1. Open the `POM Builder` tab in **Chrome DevTools**
+1. Open the `POM Builder` tab in **Chrome or Edge DevTools**
 
 2. Click the ![templateConfig](assets/configIcon.png) button
 
