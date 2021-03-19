@@ -1,1 +1,1 @@
-Welcome to the pombuilder wiki!
+Welcome to the POM Builder wiki!
